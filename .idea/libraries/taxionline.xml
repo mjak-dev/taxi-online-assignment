@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="taxionline">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/taxionline.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
